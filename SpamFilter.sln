@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GamePlatform", "SpamFilter\GamePlatform.csproj", "{1B981403-7FB2-4737-8FDB-9974D0171CEE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1B981403-7FB2-4737-8FDB-9974D0171CEE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1B981403-7FB2-4737-8FDB-9974D0171CEE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1B981403-7FB2-4737-8FDB-9974D0171CEE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1B981403-7FB2-4737-8FDB-9974D0171CEE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4F201AD4-75D5-4E7F-8768-468F87AE140F}
+	EndGlobalSection
+EndGlobal
